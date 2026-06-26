@@ -1,0 +1,47 @@
+# Virtual Environments
+backend/venv/
+venv/
+env/
+.env
+.env.*
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Uploads / Temp
+temp_uploads/
+backend/temp_uploads/
+
+# IDEs and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Database files
+data/
+
+# Next.js build output
+.next/
+out/
+
+# Logs and build info
+*.log
+*.tsbuildinfo
+
+# Local transient/temporary files
+db_api_comparison.json
+faiss_index/
+temp_check.py
+
+
