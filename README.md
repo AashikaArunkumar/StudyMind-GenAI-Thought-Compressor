@@ -1,4 +1,4 @@
-# StudyMind - Agentic GenAI-Powered Personal Learning Assistant
+ # StudyMind - Agentic GenAI-Powered Personal Learning Assistant
 
 StudyMind is an intelligent, autonomous learning assistant designed to transform how students digest and retain information. It uses a **Multi-Agent Architecture** to ingest study materials (PDFs), compress them into structured notes, manage long-term memory, and provide personalized learning tools like adaptive quizzes and daily study planners.
 
